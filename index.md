@@ -8,4 +8,9 @@ First, mapping Residential GHG emissions versus income for the state
      alt="Residential emissions and income"
      style="max-width: 100%; height: auto;">
 
+Second, the relation of Vehicle GHG Emissions and a "Library" metric for municipality walkability
+<img src="./emissions_and_walkability(1).png"
+     alt="Vehicle emissions and walkability"
+     style="max-width: 100%; height: auto;">
+
 <iframe src="emissions_and_units.html" height="855" width="95%></iframe>
