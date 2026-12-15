@@ -1,4 +1,7 @@
 Maps Relating Residential- and Vehicle-Associated Greenhouse Gas Emissions (Scopes 1 and 2, consumer-operational) to several characteristics for New Jersey and Middlesex County!
+By: Ameya Majmudar
+For: Command-Line GIS, Fall 2026
+     Professor Will Payne, PhD
 
 I used Sustainable Jersey's 2020 number for Community-Scale GHG Emissions, which has emissions due to domains including residential, commercial, industrial, and government
 tabulated by municipality. Very cool and innovative dataset, hopefully we see updates soon. The dataset was originally in Excel format; I converted to CSV, then dataframe once imported, then performed a spatial join between the NJ municipalities shapefile and the converted dataset. For one of the static maps, I joined this with the Census' median income data, and for the interactive map, I joined it with the Census' units-by-structure data. =
