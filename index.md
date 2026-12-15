@@ -4,4 +4,4 @@ I used Sustainable Jersey's 2020 number for Community-Scale GHG Emissions, which
 tabulated by municipality. Very cool and innovative dataset, hopefully we see updates soon
 
 First, mapping Residential GHG emissions versus income for the state
-<iframe src="emissions_and_income.png" height="855" width="95%></iframe>
+<iframe src="emissions_and_units.html" height="855" width="95%></iframe>
