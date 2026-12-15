@@ -18,3 +18,5 @@ The approach is to find how much of a muni the 15-minute walkable buffer from th
 Third, an interactive map exploring the NJ municipalities relative proportions of housing units by structure in which they're housed, as a measure both of density
 and of physical heating efficiency of the unit (generally speaking, an apartment will have less heat loss than an equivalent detached house because many of its surfaces are shared with other heated units. I'm also mapping both residential (natural gas+electricity) emissions and vehicle emissions. I think it's a pretty rich map as a result:
 <iframe src="emissions_and_units(3).html" height="855" width="95%"></iframe>
+
+AI Disclosure: Used fairly extensively for formatting output but close to exclusively for the brute force legend and positioning stuff. Used in 2-3 places for debugging as well.
